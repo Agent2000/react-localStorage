@@ -1,9 +1,10 @@
 import "./App.css";
+import { Demo } from "./Demo";
 
 function App() {
   return (
     <>
-      <div>HI!</div>
+      <Demo />
     </>
   );
 }
